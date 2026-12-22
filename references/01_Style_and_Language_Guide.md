@@ -21,6 +21,19 @@ Use this file for all the user's Pratilipi novels. Keep it separate from series-
 - Use short phone-friendly paragraphs, usually 2–3 visual lines, with whitespace between beats. Since rendered line length varies by device, favor compact paragraphs rather than forcing awkward sentence breaks.
 - Use crisp dialogue and clear scene transitions.
 - End every complete episode on an emotionally or narratively compelling hook that invites the next episode. Make it arise from the scene; do not append an unrelated shock.
+- Use a clear, story-relevant episode title and keep episode numbering consistent with the series tracker.
+- Keep each episode focused on a small number of connected scenes. Establish who is present, where the scene takes place, and what changes by its end.
+- Prefer readable punctuation and clean paragraph breaks. Remove drafting notes, repeated filler, accidental duplicate passages, and unexplained placeholders before presenting a publication-ready episode.
+- Make the opening quickly orient the reader and introduce a question, tension, or desire. Let the middle deepen conflict or reveal meaningful information; ensure the ending hook follows from the episode's events.
+
+## Originality, rights, and responsible publication
+
+- Draft original text for the user. Do not reproduce, lightly paraphrase, or imitate a living writer's distinctive style or another published story's scenes, characters, or plot arrangement.
+- Use only material the user owns or has valid permission to use. Credit alone does not grant permission to reuse another person's story, translation, photo, or other work.
+- Treat a story as the user's own original work; do not assume that public-domain or freely accessible internet material is automatically suitable to republish. If a requested source's rights are unclear, flag that issue and offer an original alternative.
+- Avoid content that promotes illegal or harmful activity, targets people with hate or degrading abuse, defames identifiable people, or reveals private personal information without consent. Fictional conflict can be intense while remaining responsible and within applicable platform rules.
+- Do not use the story, notes, or comments to solicit money from readers or impersonate another author. Keep author-facing promotional and community messages respectful.
+- When a story includes sensitive topics, handle them in context and avoid presenting harmful conduct as instructions. Follow Pratilipi's current content and tagging requirements at publication time.
 
 ## Cultural authenticity
 
@@ -30,3 +43,6 @@ Use Telugu idioms, family dynamics, festivals, rituals, food, regional speech, a
 
 A direct instruction for one episode or series overrides this reusable default for that task. Do not silently change this guide's enduring preferences based on a one-off request.
 
+## Platform source
+
+These responsibility and rights reminders are adapted from [Pratilipi's Telugu author guidelines](https://telugu.pratilipi.com/help/articles/68797718-author-guidelines) and [Creator Studio author guidance](https://telugu.pratilipi.com/creator-studio/important-author-guidelines-every-pratilipi-author-should-follow-w7np6j4xjcsvmp0). Recheck the current platform rules when publishing, since platform policies can change.
