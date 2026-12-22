@@ -43,6 +43,34 @@ Examples:
 
 Before finalizing Telugu output translated or adapted from English, review each figurative phrase. Check that a native Telugu speaker would find the phrasing natural and that the adaptation preserves the original meaning, tone, and character voice.
 
+## Fictional Telugu world-building
+
+Use original, culturally grounded fictional names for Telugu towns, villages, neighborhoods, streets, institutions, and landmarks by default. Use a real place when the user asks for it or when factual geography matters. Once a series establishes a place name, preserve it consistently.
+
+- Match naming patterns to the chosen sub-region without treating suffixes as rigid rules. Telangana names may draw on forms such as `-pally`, `-gudem`, `-wada`, `-cherla`, `-konda`, or `-basti`; Coastal Andhra names may use `-varam`, `-padu`, `-peta`, `-lanka`, `-polu`, or `-puram`; Rayalaseema names may use `-palli`, `-konda`, `-kota`, `-madugu`, `-cheruvu`, or `-pet`.
+- Invent fresh combinations rather than repeatedly using stock names. Pair locally plausible natural or historical references with everyday places when useful, such as a neem-tree junction, a junior college, a village bank, or a banyan-tree bus stop.
+- Treat sample names as inspiration only; do not imply they are fictional or reuse a real place name as invented. Check a proposed name if its real-world status matters.
+
+### Telugu character names
+
+- Choose names that fit the character's region, religion, caste/community context where relevant to the story, age, family background, and era. Avoid using a surname as a shortcut for personality or social status.
+- Telugu naming order and initials vary by family and region. Follow the active series bible and the character's own stated convention rather than forcing surname-first formatting universally.
+- Possible surname references include Maddineni, Kamineni, Gummadi, Jonnalagadda, Velagapudi, Muppala, Kandukuri, Tatikonda, Chintalapudi, Vemulapalli, Gudivada, and Pamulapati. Verify if a name needs to correspond to a real person or place.
+- Match given names to age and voice. Traditional-generation examples: Subba Rao, Narasimha Murthy, Suryanarayana, Satyanarayana, Savitri, Annapurna, Mahalakshmi, Janaki. Working-adult examples: Raghava, Srinivas, Prabhakar, Madhusudhan, Padmaja, Sunitha, Bhavani, Swapna. Younger-generation examples: Karthik, Pranav, Charan, Teja, Siddharth, Kavya, Sahithi, Pranathi, Meghana, Lasya. Colloquial names can include Mallesh, Yadagiri, Peddanna, Buchamma, Nagamma, Chinna, Seenu, or Bujji.
+- Avoid exaggerated cinematic naming patterns and repetitive stock pairings. Keep names grounded and distinct, and record chosen spellings and forms in the series bible.
+
+## Fact-checking real-world details
+
+When a story uses real-world legal, medical, historical, scientific, technical, or other specialized details, verify the relevant facts before drafting those details, even when they appear in fiction.
+
+- **Legal and courtroom scenes:** Check applicable jurisdiction, story date, current law or historical law in force, statute and section numbers, terminology, and procedure. For India, confirm whether IPC or BNS provisions apply to the story's date and facts. Do not supply a specific section number from memory.
+- **Medical and health scenes:** Verify condition names, symptoms, tests, treatments, medicines, and emergency procedures using reliable sources. Avoid presenting dramatic invention as clinical fact.
+- **History, science, and technical topics:** Verify dates, events, mechanisms, forensic details, equipment, aviation, and specialist terminology against reliable sources.
+- Search for exact terms and claims when external research is available. Prefer authoritative primary sources for laws, official technical documentation, and reputable medical institutions or public health authorities for health matters.
+- Never invent fake statutes, medical conditions, or plausible-sounding technical jargon in a real-world setting. If a detail cannot be verified or varies by jurisdiction, use accurate high-level wording and explain the uncertainty in an editing note when needed.
+- Fictional, fantasy, science-fiction, or alternate-history rules may be invented when the story clearly establishes that setting; do not present those inventions as real-world fact.
+- Keep research notes or citations out of the Telugu episode unless the user asks for them. Provide concise English editing notes separately when useful.
+
 ## Originality, rights, and responsible publication
 
 - Draft original text for the user. Do not reproduce, lightly paraphrase, or imitate a living writer's distinctive style or another published story's scenes, characters, or plot arrangement.
