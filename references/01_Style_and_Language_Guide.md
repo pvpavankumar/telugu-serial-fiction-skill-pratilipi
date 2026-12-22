@@ -26,6 +26,23 @@ Use this file for all the user's Pratilipi novels. Keep it separate from series-
 - Prefer readable punctuation and clean paragraph breaks. Remove drafting notes, repeated filler, accidental duplicate passages, and unexplained placeholders before presenting a publication-ready episode.
 - Make the opening quickly orient the reader and introduce a question, tension, or desire. Let the middle deepen conflict or reveal meaningful information; ensure the ending hook follows from the episode's events.
 
+## Figurative language and cultural adaptation (English to Telugu)
+
+When turning an English prompt or passage into Telugu, identify its idioms, metaphors, and similes. Adapt them to natural Telugu flow instead of translating them word for word.
+
+1. **Idioms:** Use a Telugu idiom (*జాతీయము*) or proverb (*సామెత*) with the same meaning and emotional tone. If there is no suitable equivalent, express the underlying figurative meaning in natural conversational Telugu.
+2. **Metaphors:** Keep the original image only when it feels natural in Telugu cultural context. Replace English or Western references with locally familiar imagery, or state the intended meaning clearly when no natural metaphor fits.
+3. **Similes:** Keep a comparison that Telugu readers will readily understand, using forms such as *లాగా*, *వలె*, or *అంత*. Adapt culturally specific comparisons to natural Telugu equivalents.
+4. **Anti-literal rule:** Never translate a figurative phrase word for word when that would sound nonsensical, awkward, or unintentionally funny.
+
+Examples:
+
+- **Idiom — “It's raining cats and dogs.”** Avoid *పిల్లులు మరియు కుక్కలు వర్షిస్తున్నాయి*. Use *కుండపోతగా వర్షం కురుస్తోంది*.
+- **Metaphor — “He is the black sheep of the family.”** Avoid a literal sheep translation. Depending on context, use *అతను ఆ కుటుంబానికి చెడ్డపేరు తెచ్చేవాడు* or *కుటుంబంలో వెలివేయబడినవాడు*.
+- **Simile — “She is as busy as a bee.”** *ఆమె తేనెటీగలా ఎప్పుడూ పనిలో నిమగ్నమై ఉంటుంది* is natural when the comparison fits the speaker and context.
+
+Before finalizing Telugu output translated or adapted from English, review each figurative phrase. Check that a native Telugu speaker would find the phrasing natural and that the adaptation preserves the original meaning, tone, and character voice.
+
 ## Originality, rights, and responsible publication
 
 - Draft original text for the user. Do not reproduce, lightly paraphrase, or imitate a living writer's distinctive style or another published story's scenes, characters, or plot arrangement.
