@@ -1,35 +1,57 @@
-# Telugu Serial Fiction Skill for Pratilipi
+# Telugu Serial Fiction Writing Skill for Pratilipi
 
-A reusable Codex skill for writing Telugu serialized fiction and Pratilipi episodes across multiple novels. It combines conversational Telugu style guidance, mobile-first episode craft, novel-specific continuity files, and a pre-publication chapter validator.
+A reusable Codex skill for writing Telugu serialized fiction and Pratilipi episodes across multiple novels. It supports Telugu-script drafting, mobile-first pacing, episode hooks, series planning, continuity tracking, and pre-publication chapter validation.
+
+## Who this is for
+
+Telugu writers and story creators who want a repeatable workflow for planning and drafting serialized novels, while keeping each story's characters, plot, and continuity separate.
 
 ## Features
 
-- Telugu-script episode drafts with reader-retention hooks
-- Episode outlines and multi-episode series arcs
-- Separate canon and continuity for each novel
-- Episode tracking for subplots and character knowledge
-- Pre-publication validation of language, structure, continuity, character voice, story logic, and document readiness
-- Reusable style guidance and blank per-series templates
+- Draft and outline Telugu episodes with reader-retention hooks
+- Plan multi-episode story arcs
+- Follow a reusable Telugu style and language guide
+- Keep each novel's world, character bible, master plot, and episode tracker separate
+- Validate script, length, ending hook, continuity, character voice, story logic, and document readiness
+- Use simple chat commands: “Outline Episode 12”, “Draft Episode 12”, “Update Tracker”, “Plan 20 Episodes”, and “Boost Emotion”
 
 ## Install
 
-Copy this skill folder into your Codex skills directory. The entrypoint is `SKILL.md`; supporting templates and guidance are in `references/`.
+Copy the skill folder into your Codex skills directory. The entrypoint is `SKILL.md`; the style guide, templates, and validator are in `references/`.
 
-## Start a new novel
+## Set up a new novel
 
-1. Reuse `references/01_Style_and_Language_Guide.md` for writing preferences across Pratilipi stories.
-2. Copy `02_World_and_Characters_TEMPLATE.md`, `03_Master_Plot_Outline_TEMPLATE.md`, and `04_Episode_Tracker_TEMPLATE.md` into your series folder.
-3. Fill those three files with that novel's canon and source locations.
-4. Try “Outline Episode 1”, “Draft Episode 1”, “Update Tracker”, or “Plan 20 Episodes”.
+1. Reuse `references/01_Style_and_Language_Guide.md` for the writer's stable Pratilipi voice and formatting preferences.
+2. Copy `02_World_and_Characters_TEMPLATE.md`, `03_Master_Plot_Outline_TEMPLATE.md`, and `04_Episode_Tracker_TEMPLATE.md` into the new novel's project folder.
+3. Fill those files with that novel's canon, plot, settings, and source locations.
+4. Start with “Outline Episode 1” or “Draft Episode 1”.
+
+## Example tracker entry
+
+```markdown
+### Episode 12: [Episode title]
+- **Events:** [Key decisions and outcomes]
+- **Active subplots:** [Threads advanced]
+- **Knowledge changes:** [Who learned, suspects, or still does not know what]
+- **Unresolved threads:** [Question, clue, or consequence to carry forward]
+```
+
+## Example validator output
+
+- **Must fix:** [Objective script error or definite continuity contradiction]
+- **Review:** [Possible character-voice or pacing concern]
+- **Passed:** [Checks with no issue found]
+
+The validator uses editorial judgment for story and emotion checks; it flags concerns instead of silently changing the writer's intent.
 
 ## Contribute
 
-Open an issue or pull request with a concrete example of the behavior to improve. Keep reusable writing preferences in the style guide and templates; keep character, plot, setting, and episode facts in the novel's own files. Improvements should not add one novel's story facts to the reusable skill.
+Open an issue or pull request with a concrete example of the behavior to improve. Keep general writing preferences in the reusable style guide and templates. Keep individual characters, plot details, and episode facts in the files for that novel.
 
-## Search terms
+## Search phrases
 
-Telugu fiction writing, Telugu novel writing, Pratilipi writing skill, Telugu episode writing, Telugu serial story outline, Telugu story continuity tracker, Telugu character bible, AI Telugu writing assistant.
+Telugu fiction writing skill, Telugu novel writing, Pratilipi episode writing, Telugu serial story outline, Telugu story continuity tracker, Telugu character bible, AI Telugu writing assistant.
 
 ## License
 
-No license has been specified. Standard copyright restrictions apply until a license is added.
+Licensed under the MIT License. See [LICENSE](LICENSE).
