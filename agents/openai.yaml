@@ -1,0 +1,7 @@
+interface:
+  display_name: "Telugu Serial Fiction"
+  short_description: "Plan and write Telugu family dramas for Pratilipi"
+  default_prompt: "Use $telugu-serial-fiction to draft a Telugu family drama episode for Pratilipi."
+policy:
+  allow_implicit_invocation: true
+
